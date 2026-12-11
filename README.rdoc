@@ -1,5 +1,11 @@
 = Detroit MiniTest Tool
 
+== Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under {plugins/detroit-minitest}[https://github.com/detroit/detroit/tree/master/plugins/detroit-minitest]. Its release tags there are named detroit-minitest-VERSION.
+This repository is archived.
+
 
 == DESCRIPTION
 
